@@ -1,0 +1,17 @@
+# macOS and notebook temporary files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local Python environments
+.venv/
+venv/
+
+# Downloaded drawings and generated model weights
+quickdraw_baseline/data/
+*.pt
+*.pth
+
+# Local settings
+.env
