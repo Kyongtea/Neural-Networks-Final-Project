@@ -1,19 +1,17 @@
 # Early Sketch Recognition
 
-A neural networks project investigating how early a model can
-recognize an unfinished drawing.
+This project compares four models that recognize incomplete sketches from Google Quick, Draw!.
 
-## Baseline
-- Small CNN trained on complete sketches
-- 10 Quick Draw categories
-- Evaluation at 25%, 50%, 75%, and 100% of recorded points
+## Run the notebook
 
-## Run
-Open quickdraw_baseline.ipynb in Jupyter or VS Code and run all cells.
-The notebook installs dependencies and downloads the required subset.
+Open [final_notebook.ipynb](final_notebook.ipynb) in Jupyter and choose **Run All**. The first run downloads the dataset and pretrained DoodleNet weights. The notebook trains the four models and generates the comparison results.
 
-## Planned experiments
-- CNN trained on partial sketches
-- LSTM using stroke sequences
-- Shuffled stroke order comparison
-- Human-versus-model guessing GUI
+## Run the GUI
+
+```bash
+python final_gui.py
+```
+
+The GUI uses `quickdraw_models.py` and the four trained checkpoints in `models/`. Keep them beside `final_gui.py`.
+
+Both use PyTorch, NumPy, and Pillow. The notebook also uses pandas and Matplotlib, and the GUI uses Tkinter.
